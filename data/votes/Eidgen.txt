@@ -40,10 +40,15 @@ notes: Ob ein Termin tatsächlich benützt wird ist nicht sicher. Der Bundesrat 
 14.06.2026, (blanko)
 27.09.2026, (blanko)
 29.11.2026, (blanko)
-28.02.2027, (blanko)
-06.06.2027, (blanko)
-24.10.2027, Nationalratswahlen (blanko)
-28.11.2027, (blanko)
+
+
+28. Februar 2027
+4. April 2027
+6. Juni 2027
+5. September 2027, provisorisch
+24. Oktober 2027, Nationalratswahlen
+21. November 2027, provisorisch
+
 13.02.2028, (blanko)
 21.05.2028, (blanko)
 24.09.2028, (blanko)
