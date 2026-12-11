@@ -377,9 +377,9 @@ DESCRIPTION:Ob ein Termin tatsächlich benützt wird ist nicht sicher. Der Bu
   Vorlagen zur Abstimmung gelangen.
 END:VEVENT
 BEGIN:VEVENT
-UID:01e9a9ca-cca9-5883-b662-42f145803f25
+UID:974c8329-cee7-5d0a-8504-9989eec04246
 DTSTAMP;TZID=Europe/Zurich:20270228T000000
-SUMMARY:Eidgenössische Volksabstimmung – (blanko)
+SUMMARY:Eidgenössische Volksabstimmung
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 URL;VALUE=URI:https://www.bk.admin.ch/ch/d/pore/va/vab_1_3_3_1.html
@@ -388,9 +388,20 @@ DESCRIPTION:Ob ein Termin tatsächlich benützt wird ist nicht sicher. Der Bu
   Vorlagen zur Abstimmung gelangen.
 END:VEVENT
 BEGIN:VEVENT
-UID:8cdd9eb6-3b63-5915-bca6-3b082615c230
+UID:36290fbe-f15f-581c-a4a4-15c1e1a29d64
+DTSTAMP;TZID=Europe/Zurich:20270404T000000
+SUMMARY:Eidgenössische Volksabstimmung
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+URL;VALUE=URI:https://www.bk.admin.ch/ch/d/pore/va/vab_1_3_3_1.html
+DESCRIPTION:Ob ein Termin tatsächlich benützt wird ist nicht sicher. Der Bu
+ ndesrat legt wenigstens vier Monate vor dem Abstimmungstermin fest\, welche
+  Vorlagen zur Abstimmung gelangen.
+END:VEVENT
+BEGIN:VEVENT
+UID:5600c5b3-7bd8-5055-8c14-c095d4703d26
 DTSTAMP;TZID=Europe/Zurich:20270606T000000
-SUMMARY:Eidgenössische Volksabstimmung – (blanko)
+SUMMARY:Eidgenössische Volksabstimmung
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 URL;VALUE=URI:https://www.bk.admin.ch/ch/d/pore/va/vab_1_3_3_1.html
@@ -399,9 +410,20 @@ DESCRIPTION:Ob ein Termin tatsächlich benützt wird ist nicht sicher. Der Bu
   Vorlagen zur Abstimmung gelangen.
 END:VEVENT
 BEGIN:VEVENT
-UID:350810f0-60d3-512e-b6de-26eb7bc9c6b2
+UID:cd81a610-a1d3-540e-bbd1-692312ab021b
+DTSTAMP;TZID=Europe/Zurich:20270905T000000
+SUMMARY:Eidgenössische Volksabstimmung – provisorisch
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+URL;VALUE=URI:https://www.bk.admin.ch/ch/d/pore/va/vab_1_3_3_1.html
+DESCRIPTION:Ob ein Termin tatsächlich benützt wird ist nicht sicher. Der Bu
+ ndesrat legt wenigstens vier Monate vor dem Abstimmungstermin fest\, welche
+  Vorlagen zur Abstimmung gelangen.
+END:VEVENT
+BEGIN:VEVENT
+UID:5fdfa6d3-6d04-505e-bf44-c271c3482e35
 DTSTAMP;TZID=Europe/Zurich:20271024T000000
-SUMMARY:Eidgenössische Volksabstimmung – Nationalratswahlen (blanko)
+SUMMARY:Eidgenössische Volksabstimmung – Nationalratswahlen
 DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271025
 URL;VALUE=URI:https://www.bk.admin.ch/ch/d/pore/va/vab_1_3_3_1.html
@@ -410,11 +432,11 @@ DESCRIPTION:Ob ein Termin tatsächlich benützt wird ist nicht sicher. Der Bu
   Vorlagen zur Abstimmung gelangen.
 END:VEVENT
 BEGIN:VEVENT
-UID:4927319c-826e-53dc-a3ff-6311ebe8836d
-DTSTAMP;TZID=Europe/Zurich:20271128T000000
-SUMMARY:Eidgenössische Volksabstimmung – (blanko)
-DTSTART;VALUE=DATE:20271128
-DTEND;VALUE=DATE:20271129
+UID:36efbe7b-1461-595e-ab8c-1f49b746ab43
+DTSTAMP;TZID=Europe/Zurich:20271121T000000
+SUMMARY:Eidgenössische Volksabstimmung – provisorisch
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
 URL;VALUE=URI:https://www.bk.admin.ch/ch/d/pore/va/vab_1_3_3_1.html
 DESCRIPTION:Ob ein Termin tatsächlich benützt wird ist nicht sicher. Der Bu
  ndesrat legt wenigstens vier Monate vor dem Abstimmungstermin fest\, welche
